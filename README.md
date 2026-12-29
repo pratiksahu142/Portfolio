@@ -1,73 +1,80 @@
-# Getting Started with Create React App
+<h1 align="center">Pratik Sahu | Personal Portfolio</h1>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  <a href="https://pratiksahu142.github.io/Portfolio/"><img alt="Visit portfolio" src="https://img.shields.io/badge/Portfolio-Live-00766f?style=flat-square"></a>
+  <img alt="React 18" src="https://img.shields.io/badge/React-18-102039?style=flat-square&amp;logo=react">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-102039?style=flat-square&amp;logo=tailwindcss">
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-102039?style=flat-square&amp;logo=github">
+</p>
 
-## Available Scripts
+<p align="center"><a href="https://pratiksahu142.github.io/Portfolio/"><strong>Visit my portfolio ↗</strong></a></p>
 
-In the project directory, you can run:
+I’m a Software Development Engineer II at Amazon in Seattle. I build distributed systems, AI agents, and machine learning infrastructure that help Amazon sellers grow their businesses.
 
-### `npm start`
+This portfolio brings together my work in AI and banking, selected engineering projects, and education at Northeastern University.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Preview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+<p align="center">
+  <a href="docs/images/desktop.png"><img src="docs/images/desktop.png" width="78%" alt="Desktop homepage in dark mode with my introduction, portrait, and career highlights"></a>
+  <a href="docs/images/mobile.png"><img src="docs/images/mobile.png" width="20%" alt="Mobile homepage in light mode with a compact menu and stacked layout"></a>
+</p>
 
-### `npm test`
+## Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Responsive layouts with a saved light or dark theme
+- Career timeline, featured projects, and technical skills grouped by domain
+- Downloadable résumé, social profiles, and a contact form
+- Keyboard navigation, reduced motion support, and structured data for search engines
 
-### `npm run build`
+## Tech stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Area | Tools |
+| --- | --- |
+| Interface | React 18, JavaScript, React Icons |
+| Styling | Tailwind CSS, custom CSS |
+| Contact form | Getform |
+| Testing | Jest, React Testing Library |
+| Build and hosting | Create React App, GitHub Pages |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Run locally
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+With Node.js and npm installed, run these commands in a macOS or Linux terminal.
 
-### `npm run eject`
+```sh
+git clone https://github.com/pratiksahu142/Portfolio.git
+cd Portfolio
+npm ci
+PUBLIC_URL=/ npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Open [localhost:3000](http://localhost:3000). The local contact form uses the live Getform endpoint.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Update content
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Edit [profile and education](src/data/profile.js), [experience](src/data/experience.js), [projects](src/data/projects.js), or [skills](src/data/skills.js). The first experience entry supplies the homepage role and employer. Keep the [search and sharing metadata](public/index.html) in sync when those change.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Replace [the résumé](public/resume.pdf) or [the portrait](public/portrait.jpeg) without changing the filenames.
 
-## Learn More
+## Test and deploy
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Run the test suite once and build the production site.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-
+```sh
+CI=true npm test -- --watchAll=false --runInBand
 npm run build
+```
+
+To publish from a checkout with push access to the Portfolio repository, run the following command.
+
+```sh
 npm run deploy
+```
+
+The deploy script rebuilds the site for `/Portfolio/` and publishes the contents of `build/` to the `gh-pages` branch.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/pratik-sahu-051752116) · [GitHub](https://github.com/pratiksahu142) · [LeetCode](https://leetcode.com/pratiksahu142/)
+
+© 2026 Pratik Sahu

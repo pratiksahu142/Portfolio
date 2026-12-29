@@ -2,18 +2,44 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="icon" href="%PUBLIC_URL%/mark.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#090f19" />
     <meta
-      name="{Pratik's Portfolio}"
+      name="description" content="Pratik Sahu, Software Development Engineer II at Amazon in Seattle, builds agentic AI platforms, distributed systems and machine learning infrastructure."
     />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="canonical" href="https://pratiksahu142.github.io/Portfolio/" />
+    <link rel="preload" as="image" href="%PUBLIC_URL%/portrait.jpeg" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/portrait.jpeg" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Pratik Sahu | Software Development Engineer II at Amazon" />
+    <meta property="og:description" content="Explore my work in distributed systems, AI agents and machine learning infrastructure." />
+    <meta property="og:url" content="https://pratiksahu142.github.io/Portfolio/" />
+    <meta property="og:image" content="https://pratiksahu142.github.io/Portfolio/portrait.jpeg" />
+    <meta property="og:image:alt" content="Pratik Sahu" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Pratik Sahu",
+        "url": "https://pratiksahu142.github.io/Portfolio/",
+        "image": "https://pratiksahu142.github.io/Portfolio/portrait.jpeg",
+        "jobTitle": "Software Development Engineer II",
+        "worksFor": { "@type": "Organization", "name": "Amazon" },
+        "sameAs": ["https://github.com/pratiksahu142", "https://www.linkedin.com/in/pratik-sahu-051752116"]
+      }
+    </script>
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'
+      } catch (error) {}
+    </script>
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <title>{Pratik's Portfolio}</title>
+    <title>Pratik Sahu | Software Development Engineer II at Amazon</title>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>Pratik Sahu · Software Development Engineer II at Amazon. <a href="%PUBLIC_URL%/resume.pdf">View résumé</a></noscript>
     <div id="root"></div>
   </body>
 </html>
